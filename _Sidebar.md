@@ -1,1 +1,1 @@
-Database Schema
+_Sidebar.<extension>
