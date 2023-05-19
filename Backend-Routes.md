@@ -15,6 +15,7 @@
 ### Delete a Recipe
 * DELETE /api/recipes/<int:recipe_id>
 
+
 ## Comments
 
 ### Get all comments on a recipe
@@ -26,6 +27,7 @@
 ### Edit or Delete a recipe comment
 * PUT /api/comments/<int:comment_id>
 * DELETE /api/comments/<int:comment_id>
+
 
 ## Like a recipe or Follow a user
 
@@ -39,7 +41,3 @@
 * GET /api/users/follows
 * POST /api/users/<int:user_id>/follows
 * DELETE /api/users/<int:user_id>/follows
-
-
-
-(GET a users profile)
