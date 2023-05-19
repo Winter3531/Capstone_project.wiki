@@ -10,3 +10,5 @@
 * Upon the selection of a recipe a user will see an ingredients list, preparation directions, likes and comments
 * a user can add a comment or edit a former comment
 
+## `/profile`
+* This page will display the users posted recipes and how many followers they have
